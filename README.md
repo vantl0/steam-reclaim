@@ -9,7 +9,7 @@ Nothing is removed unless you pass `--apply`.
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/iinze0/steam-reclaim/main/steam-reclaim -o ~/.local/bin/steam-reclaim
+curl -fsSL https://raw.githubusercontent.com/vantl0/steam-reclaim/main/steam-reclaim -o ~/.local/bin/steam-reclaim
 chmod +x ~/.local/bin/steam-reclaim
 ```
 
